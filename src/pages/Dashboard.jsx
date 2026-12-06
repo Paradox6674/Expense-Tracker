@@ -19,13 +19,9 @@ const Dashboard = () => {
             <div className="xl:col-span-3">
               <RecentTransactions />
             </div>
-
           </div>
-
         </main>
-
       </div>
-
     </div>
   );
 };

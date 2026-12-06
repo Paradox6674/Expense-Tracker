@@ -30,7 +30,7 @@ const AddExpense = () => {
           <input
             type="text"
             placeholder="Enter expense name..."
-            className="border border-gray-300 w-355 px rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-violet-500"
+            className="border border-gray-300 w-full px-3 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-violet-500"
           />
         </div>
 
@@ -43,7 +43,7 @@ const AddExpense = () => {
           <input
             type="number"
             placeholder="Enter amount..."
-            className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-violet-500"
+            className="border border-gray-300 w-full px-3 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-violet-500"
           />
         </div>
 
